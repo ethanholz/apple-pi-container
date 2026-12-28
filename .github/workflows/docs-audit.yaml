@@ -22,7 +22,7 @@ jobs:
         with:
           node-version: 24
 
-      - uses: shaftoe/pi-coding-agent-action@c9c89dcabbf612ab2a528acfad8785a8075e22f3 # v2.30.2
+      - uses: shaftoe/pi-coding-agent-action@2b1495961882c5f9982dd4eeb379f89852261ad1 # v2.32.0
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           provider: openrouter
